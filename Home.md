@@ -9,3 +9,5 @@ This features are planned (not in order of priority):
 3) UI redesign and customization
 4) Desktop sharing
 5) Packages for the most popular Linux distros
+6) Contacts circles
+7) More translations
