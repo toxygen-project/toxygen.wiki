@@ -2,7 +2,7 @@
 
 # Project roadmap
 
-This features are planned (not in order of priority):
+These features are planned (not in order of priority):
 
 1) New group chats support
 2) Total refactoring
