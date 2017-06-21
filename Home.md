@@ -11,3 +11,4 @@ These features are planned (not in order of priority):
 5) Packages for the most popular Linux distros
 6) Contacts circles
 7) More translations
+8) DB rewriting
