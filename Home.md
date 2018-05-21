@@ -16,3 +16,5 @@ These features are planned (not in order of priority):
 8) QR codes generation
 
 ~9) Identicons~
+
+10) Auto backups suppport
