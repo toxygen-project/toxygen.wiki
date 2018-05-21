@@ -12,4 +12,4 @@ These features are planned (not in order of priority):
 6) More translations
 7) DB rewriting
 8) QR codes generation
-9) Identicons
+~9) Identicons~
