@@ -10,6 +10,7 @@ These features are planned (not in order of priority):
 4) Packages for the most popular Linux distros
 5) Contacts circles
 6) More translations
-7) DB rewriting
+~7) DB rewriting~
 8) QR codes generation
+
 ~9) Identicons~
