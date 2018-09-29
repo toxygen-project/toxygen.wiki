@@ -4,7 +4,7 @@
 
 These features are planned (not in order of priority):
 
-1) New group chats support
+~1) New group chats support~
 2) Total refactoring
 3) UI redesign and customization
 4) Packages for the most popular Linux distros
